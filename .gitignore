@@ -1,0 +1,7 @@
+data/
+corpus.zip
+runs/
+*.gguf
+__pycache__/
+.env
+*.zip
