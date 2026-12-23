@@ -1,1 +1,6 @@
-{"seconds": 232.16794620899998, "gpu": "Tesla T4", "peak_allocated_GiB": 7.7410807609558105, "samples": 67}
+{
+  "gpu": "Tesla T4",
+  "samples": 67,
+  "seconds": 232.16794620899998,
+  "peak_allocated_GiB": 7.7410807609558105
+}

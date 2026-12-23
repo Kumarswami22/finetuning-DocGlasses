@@ -1,1 +1,11 @@
-{"n": 80, "valid_fraction": 0.8125, "rougeL": 0.22846714394611195}
+{
+  "n": 80,
+  "valid_fraction": 0.8125,
+  "rougeL": 0.22846714394611195,
+  "after_normalization": {
+    "n": 80,
+    "valid": 65,
+    "valid_fraction": 0.8125,
+    "rougeL": 0.22846714394611195
+  }
+}
